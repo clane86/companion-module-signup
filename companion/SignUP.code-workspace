@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"path": "../../../../Volumes/SignUP"
+		},
+		{
+			"path": ".."
+		},
+		{
+			"name": "companion-module-template-js",
+			"path": "../../companion-module-template-js"
+		}
+	],
+	"settings": {}
+}
