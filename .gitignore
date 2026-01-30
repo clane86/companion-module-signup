@@ -1,5 +1,6 @@
 node_modules/
 pkg/
+*.tgz
 .yarn/
 .yarnrc.yml
 yarn.lock
